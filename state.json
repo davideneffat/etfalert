@@ -2,16 +2,16 @@
   "EMAE.MI": {
     "alert_count": 3,
     "last_alert_quote_date": "2026-11-20",
-    "last_successful_check": "2026-12-29T00:50:28.307225+00:00",
+    "last_successful_check": "2026-12-29T22:33:24.577790+00:00",
     "peak_price": 122.16000366210938,
     "reference_price": 94.05999755859375
   },
   "MWRD.MI": {
     "alert_count": 1,
     "last_alert_quote_date": "2026-12-23",
-    "last_successful_check": "2026-12-29T00:50:28.179368+00:00",
+    "last_successful_check": "2026-12-29T22:33:24.447654+00:00",
     "peak_price": 175.70809936523438,
     "reference_price": 164.89999389648438
   },
-  "last_run": "2026-12-29T00:50:28.307349+00:00"
+  "last_run": "2026-12-29T22:33:24.577929+00:00"
 }
